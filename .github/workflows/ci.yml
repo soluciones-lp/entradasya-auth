@@ -156,6 +156,7 @@ jobs:
     timeout-minutes: 10
     # Solo este trabajo puede publicar (packages) y pedir la identidad con la que se firma (id-token)
     permissions:
+      contents: read
       packages: write
       id-token: write
     env:
