@@ -20,7 +20,7 @@ app.get('/health', asyncHandler(async (req, res) => {
   }
 }));
 
-// ---- Rutas del contrato: ../../contratos/auth.md ----
+// ---- Rutas del contrato: https://github.com/soluciones-lp/eventos/blob/main/contratos/auth.md ----
 const ROLES = ['cliente', 'organizador', 'portero'];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const BCRYPT_ROUNDS = 10;

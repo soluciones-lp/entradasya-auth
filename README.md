@@ -6,7 +6,7 @@
 | **Tecnología** | Node.js 20 + Express |
 | **Puerto** | 3001 |
 | **Base de datos** | `auth_db` (usuario `auth_user`) |
-| **Contrato** | [contratos/auth.md](../../contratos/auth.md) y [acuerdos globales](../../contratos/00-acuerdos-globales.md) |
+| **Contrato** | [contratos/auth.md](https://github.com/soluciones-lp/eventos/blob/main/contratos/auth.md) y [acuerdos globales](https://github.com/soluciones-lp/eventos/blob/main/contratos/00-acuerdos-globales.md) |
 
 Gestiona los usuarios y emite el **JWT** que usan todos los demás servicios.
 
@@ -51,7 +51,7 @@ Gestiona los usuarios y emite el **JWT** que usan todos los demás servicios.
 
 ## Cómo ejecutarlo
 
-**Requisitos:** Node.js 20 o superior, y PostgreSQL con `auth_db` creada. Para crearla, ejecuta [infra/postgres/init.sql](../../infra/postgres/init.sql).
+**Requisitos:** Node.js 20 o superior, y PostgreSQL con `auth_db` creada. Para crearla, ejecuta [infra/postgres/init.sql](https://github.com/soluciones-lp/eventos/blob/main/infra/postgres/init.sql).
 
 ```bash
 cp .env.example .env          # y edita los valores
